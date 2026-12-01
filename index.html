@@ -641,8 +641,8 @@ section{position:relative}
 <!-- 1. Что даёт распродажа -->
 <section class="door">
     <div class="wrap price-up">
-      <div class="tl">До окончания распродажи</div>
-      <div class="timer" data-timer data-until="2026-12-03T23:59:59+03:00">
+      <div class="tl">До повышения цен</div>
+      <div class="timer" data-timer data-until="2026-12-01T23:59:59+03:00">
         <div class="u"><b data-d>00</b><small>дней</small></div><div class="u"><b data-h>00</b><small>часов</small></div>
         <div class="u"><b data-m>00</b><small>минут</small></div><div class="u"><b data-s>00</b><small>секунд</small></div>
       </div>
@@ -822,7 +822,7 @@ section{position:relative}
     <h2 class="h2">Частые <em>вопросы</em></h2>
     <details open><summary>Когда я получу доступ?</summary><p>Сразу после оплаты. Доступ к урокам и подаркам откроется автоматически.</p></details>
     <details><summary>Чем пакет выгоднее, чем лоты по отдельности?</summary><p>В пакете уроки дешевле, чем по отдельности: выгода до 6 530 ₽. И только в пакетах есть подарки: капсулы, разбор гардероба, Библиотека знаний и База формул.</p></details>
-    <details><summary>Сколько длится распродажа?</summary><p>С 27 ноября по 3 декабря включительно. Распродажа завершится 3 декабря в 23:59 по Москве.</p></details>
+    <details><summary>Сколько длится распродажа?</summary><p>С 27 ноября по 3 декабря включительно. Цены повысятся 1 декабря в 23:59 по Москве.</p></details>
     <details><summary>Я живу не в России. Как оплатить?</summary><p>Добавьте материалы в корзину. Доступные способы оплаты можно посмотреть при оформлении заказа. Если нужного способа нет, обратитесь в службу заботы.</p></details>
     <details><summary>Можно ли в рассрочку?</summary><p>Доступность рассрочки и её условия можно проверить при оформлении заказа.</p></details>
   </div>
@@ -832,7 +832,7 @@ section{position:relative}
 <section class="check dark">
   <div class="wrap">
     <h2 class="h2">Выберите себя <em>сегодня</em></h2>
-    <p class="lead2" style="margin:0 auto;color:rgba(246,240,231,.85)">Распродажа идёт по 3 декабря включительно, до 23:59 по Москве.</p>
+    <p class="lead2" style="margin:0 auto;color:rgba(246,240,231,.85)">Распродажа идёт по 3 декабря включительно. Цены повысятся 1 декабря в 23:59 по Москве.</p>
     <div class="timer" data-timer>
       <div class="u"><b data-d>00</b><small>дней</small></div><div class="u"><b data-h>00</b><small>часов</small></div>
       <div class="u"><b data-m>00</b><small>минут</small></div><div class="u"><b data-s>00</b><small>секунд</small></div>
@@ -871,7 +871,7 @@ section{position:relative}
   function tick(){
     var now=Date.now();
     document.querySelectorAll('[data-timer]').forEach(function(t){
-      var left=Math.max(0,new Date(t.dataset.until||'2026-12-03T23:59:59+03:00').getTime()-now);
+      var left=Math.max(0,new Date(t.dataset.until||'2026-12-01T23:59:59+03:00').getTime()-now);
       var d=Math.floor(left/864e5), h=Math.floor(left%864e5/36e5), m=Math.floor(left%36e5/6e4), s=Math.floor(left%6e4/1e3);
       t.querySelector('[data-d]').textContent=p(d); t.querySelector('[data-h]').textContent=p(h);
       t.querySelector('[data-m]').textContent=p(m); t.querySelector('[data-s]').textContent=p(s);
